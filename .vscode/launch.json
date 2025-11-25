@@ -1,0 +1,15 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "C fun",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "/tmp/${fileBasenameNoExtension}",
+            "cwd": "${fileDirname}",
+            "stopAtEntry": false,
+            "MIMode": "lldb",
+            "externalConsole": false 
+        }
+    ]
+}
